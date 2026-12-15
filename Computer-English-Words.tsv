@@ -1,0 +1,1883 @@
+DevOps	开发运维	DevOps与工具
+Continuous Integration, CI	持续集成	DevOps与工具
+Continuous Delivery, CD	持续交付	DevOps与工具
+Continuous Deployment	持续部署	DevOps与工具
+Continuous Testing, CT	持续测试	DevOps与工具
+Pipeline	流水线	DevOps与工具
+Build	构建	DevOps与工具
+Build Tool	构建工具	DevOps与工具
+Version Control	版本控制	DevOps与工具
+Source Code Management, SCM	源代码管理	DevOps与工具
+Repository	代码仓库	DevOps与工具
+Branch	分支	DevOps与工具
+Merge	合并	DevOps与工具
+Pull Request, PR	拉取请求	DevOps与工具
+Code Review	代码审查	DevOps与工具
+Commit	提交	DevOps与工具
+Tag	标签	DevOps与工具
+Release	发布	DevOps与工具
+Semantic Versioning, SemVer	语义化版本	DevOps与工具
+Container	容器	DevOps与工具
+Containerization	容器化	DevOps与工具
+Container Image	容器镜像	DevOps与工具
+Container Registry	镜像仓库	DevOps与工具
+Docker	Docker容器平台	DevOps与工具
+Kubernetes, K8s	容器编排平台	DevOps与工具
+Container Orchestration	容器编排	DevOps与工具
+Cluster	集群	DevOps与工具
+Node	节点	DevOps与工具
+Pod	容器组	DevOps与工具
+Namespace	命名空间	DevOps与工具
+Deployment	部署	DevOps与工具
+Service	服务	DevOps与工具
+Ingress	入口	DevOps与工具
+ConfigMap	配置映射	DevOps与工具
+Secret	密钥	DevOps与工具
+Persistent Volume, PV	持久卷	DevOps与工具
+Persistent Volume Claim, PVC	持久卷声明	DevOps与工具
+Autoscaling	自动扩缩容	DevOps与工具
+Horizontal Pod Autoscaler, HPA	水平自动扩缩容	DevOps与工具
+Load Balancing	负载均衡	DevOps与工具
+Service Discovery	服务发现	DevOps与工具
+Service Mesh	服务网格	DevOps与工具
+Sidecar Pattern	边车模式	DevOps与工具
+Infrastructure as Code, IaC	基础设施即代码	DevOps与工具
+Configuration Management	配置管理	DevOps与工具
+Immutable Infrastructure	不可变基础设施	DevOps与工具
+Virtual Machine, VM	虚拟机	DevOps与工具
+Virtualization	虚拟化	DevOps与工具
+Cloud Computing	云计算	DevOps与工具
+Public Cloud	公有云	DevOps与工具
+Private Cloud	私有云	DevOps与工具
+Hybrid Cloud	混合云	DevOps与工具
+Multi-Cloud	多云	DevOps与工具
+Serverless	无服务器	DevOps与工具
+Function as a Service, FaaS	函数即服务	DevOps与工具
+Platform as a Service, PaaS	平台即服务	DevOps与工具
+Infrastructure as a Service, IaaS	基础设施即服务	DevOps与工具
+Software as a Service, SaaS	软件即服务	DevOps与工具
+Automation	自动化	DevOps与工具
+Script	脚本	DevOps与工具
+Shell Script	Shell脚本	DevOps与工具
+Command-Line Interface, CLI	命令行界面	DevOps与工具
+Package Manager	包管理器	DevOps与工具
+Dependency Management	依赖管理	DevOps与工具
+Artifact	制品	DevOps与工具
+Artifact Repository	制品仓库	DevOps与工具
+Development Environment	开发环境	DevOps与工具
+Testing Environment	测试环境	DevOps与工具
+Staging Environment	预发布环境	DevOps与工具
+Production Environment	生产环境	DevOps与工具
+Blue-Green Deployment	蓝绿部署	DevOps与工具
+Canary Release	金丝雀发布	DevOps与工具
+Rolling Update	滚动更新	DevOps与工具
+Rollback	回滚	DevOps与工具
+Feature Flag	功能开关	DevOps与工具
+Gradual Rollout	灰度发布	DevOps与工具
+Monitoring	监控	DevOps与工具
+Logging	日志	DevOps与工具
+Log Aggregation	日志聚合	DevOps与工具
+Metrics	指标	DevOps与工具
+Alerting	告警	DevOps与工具
+Observability	可观测性	DevOps与工具
+Distributed Tracing	分布式链路追踪	DevOps与工具
+Health Check	健康检查	DevOps与工具
+Readiness Probe	就绪探针	DevOps与工具
+Liveness Probe	存活探针	DevOps与工具
+Site Reliability Engineering, SRE	站点可靠性工程	DevOps与工具
+Service Level Agreement, SLA	服务等级协议	DevOps与工具
+Service Level Objective, SLO	服务等级目标	DevOps与工具
+Service Level Indicator, SLI	服务等级指标	DevOps与工具
+Error Budget	错误预算	DevOps与工具
+Incident	故障	DevOps与工具
+Incident Management	故障管理	DevOps与工具
+Postmortem	事后复盘	DevOps与工具
+On-Call	值班	DevOps与工具
+Availability	可用性	DevOps与工具
+Reliability	可靠性	DevOps与工具
+Fault Tolerance	容错	DevOps与工具
+High Availability, HA	高可用	DevOps与工具
+Disaster Recovery, DR	灾难恢复	DevOps与工具
+Backup	备份	DevOps与工具
+Restore	恢复	DevOps与工具
+Chaos Engineering	混沌工程	DevOps与工具
+DevSecOps	开发安全运维	DevOps与工具
+Vulnerability Scanning	漏洞扫描	DevOps与工具
+Static Application Security Testing, SAST	静态应用安全测试	DevOps与工具
+Dynamic Application Security Testing, DAST	动态应用安全测试	DevOps与工具
+Software Bill of Materials, SBOM	软件物料清单	DevOps与工具
+Secrets Management	密钥管理	DevOps与工具
+Identity and Access Management, IAM	身份与访问管理	DevOps与工具
+Principle of Least Privilege	最小权限原则	DevOps与工具
+Network Policy	网络策略	DevOps与工具
+Firewall	防火墙	DevOps与工具
+Reverse Proxy	反向代理	DevOps与工具
+Domain Name System, DNS	域名系统	DevOps与工具
+Content Delivery Network, CDN	内容分发网络	DevOps与工具
+Transport Layer Security, TLS	传输层安全	DevOps与工具
+Certificate	证书	DevOps与工具
+Application Performance Monitoring, APM	应用性能监控	DevOps与工具
+Log Rotation	日志轮转	DevOps与工具
+Resource Limits	资源限制	DevOps与工具
+Resource Requests	资源请求	DevOps与工具
+Elastic Scaling	弹性伸缩	DevOps与工具
+Capacity Planning	容量规划	DevOps与工具
+Cost Optimization	成本优化	DevOps与工具
+Cloud Native	云原生	DevOps与工具
+Microservices	微服务	DevOps与工具
+Message Queue	消息队列	DevOps与工具
+Cloud Backup	云备份	云计算
+Backend as a Service, BaaS	后端即服务	云计算
+Functions as a Service, FaaS	功能即服务	云计算
+Network as a Service, NaaS	网络即服务	云计算
+Machine as a Service, MaaS	物联网即服务	云计算
+Computational Virtualization	计算虚拟化	云计算
+Storage Virtualization	存储虚拟化	云计算
+Network Virtualization	网络虚拟化	云计算
+Desktop Virtualization	桌面虚拟化	云计算
+Network Function Virtualization, NFV	网络功能虚拟化	云计算
+Software Defined Network, SDN	软件定义网络	云计算
+Resources Pool	资源池	云计算
+Cloud Migration	云迁移	云计算
+Cloud Security	云安全	云计算
+Cloud Storage	云存储	云计算
+CloudOS	云操作系统	云计算
+Elastic Compute Cloud, EC2	弹性计算云	云计算
+Virtual Private Cloud	虚拟私有云	云计算
+Business Continuity	业务连续性	云计算
+Load Balance	负载均衡	云计算
+High Availability	高可用性	云计算
+Network Storage Technologies	网络存储	云计算
+Scalability	可伸缩性/可拓展性	云计算
+Orchestration	编排	云计算
+Middleware	中间件	云计算
+Service-Level Agreement, SLA	服务等级协议	云计算
+Grid Computing	网格计算	云计算
+Distributed Computing	分布式计算	云计算
+Fog Computing	雾计算	云计算
+Edge Computing	边缘计算	云计算
+Parallel Computing	并行计算	云计算
+Utility computing	效用计算	云计算
+Storage Area Networ, SAN	存储区域网络	云计算
+multi-tenancy technology	多租户技术	云计算
+Cloud Server	云服务器	云计算
+Cloud Database	云数据库	云计算
+Object Storage	对象存储	云计算
+Block Storage	块存储	云计算
+File Storage	文件存储	云计算
+Cold Storage	冷存储	云计算
+Hot Storage	热存储	云计算
+Archive Storage	归档存储	云计算
+Snapshot	快照	云计算
+Auto Scaling	弹性伸缩	云计算
+Horizontal Scaling	水平扩展	云计算
+Vertical Scaling	垂直扩展	云计算
+Availability Zone, AZ	可用区	云计算
+Region	地域	云计算
+Data Center	数据中心	云计算
+Cloud Firewall	云防火墙	云计算
+Cloud Monitoring	云监控	云计算
+Log Service	日志服务	云计算
+Serverless Computing	无服务器计算	云计算
+Cloud Function	云函数	云计算
+Container Service	容器服务	云计算
+Image Registry	镜像仓库	云计算
+Development and Operations, DevOps	开发运维一体化	云计算
+Cloud Desktop	云桌面	云计算
+Cloud Gaming	云游戏	云计算
+Cloud Disaster Recovery	云灾备	云计算
+Multi-Region Active-Active	异地多活	云计算
+Direct Connect	专线接入	云计算
+Virtual Private Network, VPN	虚拟专用网络	云计算
+Elastic IP Address, EIP	弹性公网地址	云计算
+Pay As You Go	按量付费	云计算
+Reserved Instance	预留实例	云计算
+Spot Instance	竞价实例	云计算
+Key Management Service, KMS	密钥管理服务	云计算
+Vendor Lock-in	供应商锁定	云计算
+Data Sovereignty	数据主权	云计算
+Artificial Intelligence, AI	人工智能	人工智能与大模型
+Large Language Model, LLM	大语言模型	人工智能与大模型
+Generative Artificial Intelligence, GenAI	生成式人工智能	人工智能与大模型
+Natural Language Processing, NLP	自然语言处理	人工智能与大模型
+Natural Language Understanding, NLU	自然语言理解	人工智能与大模型
+Natural Language Generation, NLG	自然语言生成	人工智能与大模型
+Computer Vision, CV	计算机视觉	人工智能与大模型
+Automatic Speech Recognition, ASR	语音识别	人工智能与大模型
+Text-to-Speech, TTS	语音合成	人工智能与大模型
+Machine Translation, MT	机器翻译	人工智能与大模型
+Transformer Architecture	Transformer架构	人工智能与大模型
+Attention Mechanism	注意力机制	人工智能与大模型
+Self-Attention	自注意力	人工智能与大模型
+Multi-Head Attention	多头注意力	人工智能与大模型
+Positional Encoding	位置编码	人工智能与大模型
+Encoder	编码器	人工智能与大模型
+Decoder	解码器	人工智能与大模型
+Pre-training	预训练	人工智能与大模型
+Fine-tuning	微调	人工智能与大模型
+Instruction Tuning	指令微调	人工智能与大模型
+Supervised Fine-Tuning, SFT	监督微调	人工智能与大模型
+Reinforcement Learning from Human Feedback, RLHF	人类反馈强化学习	人工智能与大模型
+Direct Preference Optimization, DPO	直接偏好优化	人工智能与大模型
+Prompt	提示词	人工智能与大模型
+Prompt Engineering	提示工程	人工智能与大模型
+System Prompt	系统提示	人工智能与大模型
+Zero-Shot Learning	零样本学习	人工智能与大模型
+Few-Shot Learning	少样本学习	人工智能与大模型
+In-Context Learning, ICL	上下文学习	人工智能与大模型
+Chain-of-Thought, CoT	思维链	人工智能与大模型
+Retrieval-Augmented Generation, RAG	检索增强生成	人工智能与大模型
+Vector Database	向量数据库	人工智能与大模型
+Embedding	嵌入	人工智能与大模型
+Word Embedding	词嵌入	人工智能与大模型
+Token	词元	人工智能与大模型
+Tokenization	分词	人工智能与大模型
+Vocabulary	词表	人工智能与大模型
+Context Window	上下文窗口	人工智能与大模型
+Hallucination	幻觉	人工智能与大模型
+Temperature	温度参数	人工智能与大模型
+Sampling	采样	人工智能与大模型
+Greedy Decoding	贪心解码	人工智能与大模型
+Beam Search	束搜索	人工智能与大模型
+Maximum Output Tokens	最大输出词元数	人工智能与大模型
+Inference	推理	人工智能与大模型
+Parameter	参数	人工智能与大模型
+Parameter Count	参数量	人工智能与大模型
+Model Weights	模型权重	人工智能与大模型
+Open-Source Model	开源模型	人工智能与大模型
+Closed-Source Model	闭源模型	人工智能与大模型
+Foundation Model	基础模型	人工智能与大模型
+Multimodal Model	多模态模型	人工智能与大模型
+Vision-Language Model, VLM	视觉语言模型	人工智能与大模型
+Text-to-Image	文生图	人工智能与大模型
+Text-to-Video	文生视频	人工智能与大模型
+Diffusion Model	扩散模型	人工智能与大模型
+Generative Adversarial Network, GAN	生成对抗网络	人工智能与大模型
+Variational Autoencoder, VAE	变分自编码器	人工智能与大模型
+Autoregressive Model	自回归模型	人工智能与大模型
+Masked Language Model, MLM	掩码语言模型	人工智能与大模型
+Causal Language Model, CLM	因果语言模型	人工智能与大模型
+Agent	智能体	人工智能与大模型
+Multi-Agent System, MAS	多智能体系统	人工智能与大模型
+Tool Calling	工具调用	人工智能与大模型
+Function Calling	函数调用	人工智能与大模型
+Plugin	插件	人工智能与大模型
+Model Context Protocol, MCP	模型上下文协议	人工智能与大模型
+Agent Orchestration	智能体编排	人工智能与大模型
+Planning	规划	人工智能与大模型
+Long-Term Memory	长期记忆	人工智能与大模型
+Short-Term Memory	短期记忆	人工智能与大模型
+Knowledge Base	知识库	人工智能与大模型
+Knowledge Graph, KG	知识图谱	人工智能与大模型
+Semantic Search	语义搜索	人工智能与大模型
+Vector Search	向量检索	人工智能与大模型
+Cosine Similarity	余弦相似度	人工智能与大模型
+Reranking	重排序	人工智能与大模型
+Document Chunking	文档切分	人工智能与大模型
+Chunk	文本块	人工智能与大模型
+Dataset	数据集	人工智能与大模型
+Corpus	语料库	人工智能与大模型
+Annotation	标注	人工智能与大模型
+Data Labeling	数据标注	人工智能与大模型
+Synthetic Data	合成数据	人工智能与大模型
+Data Cleaning	数据清洗	人工智能与大模型
+Deduplication	去重	人工智能与大模型
+Alignment	对齐	人工智能与大模型
+Content Moderation	内容审核	人工智能与大模型
+Red Teaming	红队测试	人工智能与大模型
+Jailbreak Attack	越狱攻击	人工智能与大模型
+Prompt Injection	提示注入	人工智能与大模型
+Bias	偏见	人工智能与大模型
+Fairness	公平性	人工智能与大模型
+Explainable Artificial Intelligence, XAI	可解释人工智能	人工智能与大模型
+Model Evaluation	模型评估	人工智能与大模型
+Benchmark	基准测试	人工智能与大模型
+Perplexity	困惑度	人工智能与大模型
+Model Compression	模型压缩	人工智能与大模型
+Quantization	量化	人工智能与大模型
+Knowledge Distillation	知识蒸馏	人工智能与大模型
+Low-Rank Adaptation, LoRA	低秩适应	人工智能与大模型
+Parameter-Efficient Fine-Tuning, PEFT	参数高效微调	人工智能与大模型
+Adapter	适配器	人工智能与大模型
+Model Deployment	模型部署	人工智能与大模型
+Model Serving	模型服务	人工智能与大模型
+Inference Optimization	推理优化	人工智能与大模型
+Key-Value Cache, KV Cache	键值缓存	人工智能与大模型
+Batching	批处理	人工智能与大模型
+Streaming Output	流式输出	人工智能与大模型
+Latency	延迟	人工智能与大模型
+Throughput	吞吐量	人工智能与大模型
+Graphics Processing Unit, GPU	图形处理器	人工智能与大模型
+Tensor Processing Unit, TPU	张量处理器	人工智能与大模型
+Neural Processing Unit, NPU	神经网络处理器	人工智能与大模型
+Mixture of Experts, MoE	混合专家模型	人工智能与大模型
+Sparse Model	稀疏模型	人工智能与大模型
+Emergent Abilities	涌现能力	人工智能与大模型
+Artificial General Intelligence, AGI	通用人工智能	人工智能与大模型
+Artificial Super Intelligence, ASI	超级人工智能	人工智能与大模型
+Narrow Artificial Intelligence	狭义人工智能	人工智能与大模型
+Human-Computer Interaction, HCI	人机交互	人工智能与大模型
+Dialogue System	对话系统	人工智能与大模型
+autonomous computing	自主计算	分布式系统
+synchronisation	同步	分布式系统
+asynchronisation	异步	分布式系统
+Peer-to-Peer(P2P)	点对点	分布式系统
+Transparency	透明性	分布式系统
+Replication	复制	分布式系统
+Concurrency	并发	分布式系统
+geographically	地域	分布式系统
+administratively	管理	分布式系统
+domain	域	分布式系统
+zone	区	分布式系统
+High performance distributed computing systems	高性能分布式计算系统	分布式系统
+Distributed information systems	分布式信息系统	分布式系统
+Distributed systems for pervasive computing	分布式普适系统	分布式系统
+Centralised	中心化	分布式系统
+Decentralised	去中心化	分布式系统
+multiprocessor	多处理器	分布式系统
+multicore	多核	分布式系统
+message passing interface(MPI)	信息传递接口	分布式系统
+cluster computing	集群计算	分布式系统
+Collective	汇集层	分布式系统
+Fabric	光纤层	分布式系统
+Distributed Transaction Processing	分布式事务处理	分布式系统
+nested transaction	嵌套式事务	分布式系统
+atomic	原子性	分布式系统
+consistent	一致性	分布式系统
+isolated	独立性	分布式系统
+durable	持久性	分布式系统
+Internet of Things(IoT)	物联网	分布式系统
+sensor networks	传感器网络	分布式系统
+Layered architectures	分层架构	分布式系统
+Object-based architectures	基于对象的架构	分布式系统
+load balancer	负载均衡器	分布式系统
+Event-based	事件驱动	分布式系统
+Event bus	事件总线	分布式系统
+publish	发布	分布式系统
+subscribe	订阅	分布式系统
+Hybrid Architectures	混合层	分布式系统
+Edge-server systems	边界服务器系统	分布式系统
+boundary	分界线	分布式系统
+End-users	终端用户	分布式系统
+Interprocess communication	进程间通信	分布式系统
+Data link layer trailer	数据链路层报尾	分布式系统
+transient	瞬时	分布式系统
+persistent	持久	分布式系统
+call	请求	分布式系统
+across-platform	跨平台	分布式系统
+Service Oriented Architectures(SOA)	面向服务架构	分布式系统
+Remote Method Invocation(MRI)	远程方法调用	分布式系统
+Simple Object Access Protocol(SOAP)	简单对象访问协议	分布式系统
+Naming	命名	分布式系统
+Hash Tables	哈希表	分布式系统
+Namespaces	名称空间	分布式系统
+Closure Mechanism	终止机制	分布式系统
+linking	链接	分布式系统
+aliases	别称	分布式系统
+mounting	挂载	分布式系统
+Iterative	迭代	分布式系统
+Recursive	递归	分布式系统
+compiler	编译器	分布式系统
+editor	编辑器	分布式系统
+timer	计时器	分布式系统
+counter	计数器	分布式系统
+holding register	保存寄存器	分布式系统
+clock tick	时钟滴答	分布式系统
+clock synchronisation algorithms	时间同步算法	分布式系统
+network time protocol(NTP)	网络时间协议	分布式系统
+reference clock	参考时钟	分布式系统
+time daemon	时间守护程序	分布式系统
+reference broadcast synchronisation(RBS)	参考广播同步化	分布式系统
+failure	失败	分布式系统
+error	错误	分布式系统
+fault	故障	分布式系统
+Byzantine failure	拜占庭故障	分布式系统
+Information redundancy	信息冗余	分布式系统
+Time redundancy	时间冗余	分布式系统
+Physical redundancy	物理冗余	分布式系统
+Process Resilience	进程恢复	分布式系统
+consensus	一致性	分布式系统
+nonfaulty	无故障	分布式系统
+Distributed System	分布式系统	分布式系统
+Sharding	分片	分布式系统
+Partitioning	分区	分布式系统
+Consistent Hashing	一致性哈希	分布式系统
+Consensus Algorithm	共识算法	分布式系统
+Raft Algorithm, Raft	Raft算法	分布式系统
+Paxos Algorithm, Paxos	Paxos算法	分布式系统
+Leader Election	领导者选举	分布式系统
+Heartbeat	心跳	分布式系统
+Lease	租约	分布式系统
+Vector Clock	向量时钟	分布式系统
+Logical Clock	逻辑时钟	分布式系统
+Lamport Clock	Lamport时钟	分布式系统
+CAP Theorem	CAP定理	分布式系统
+Basically Available Soft State Eventually Consistent, BASE	BASE理论	分布式系统
+Eventual Consistency	最终一致性	分布式系统
+Strong Consistency	强一致性	分布式系统
+Linearizability	线性一致性	分布式系统
+Sequential Consistency	顺序一致性	分布式系统
+Causal Consistency	因果一致性	分布式系统
+Two-Phase Commit, 2PC	两阶段提交	分布式系统
+Three-Phase Commit, 3PC	三阶段提交	分布式系统
+Distributed Lock	分布式锁	分布式系统
+Distributed Transaction	分布式事务	分布式系统
+Distributed Cache	分布式缓存	分布式系统
+Distributed File System, DFS	分布式文件系统	分布式系统
+Distributed Database	分布式数据库	分布式系统
+Service Registration	服务注册	分布式系统
+API Gateway	API网关	分布式系统
+Circuit Breaker	熔断	分布式系统
+Rate Limiting	限流	分布式系统
+Service Degradation	服务降级	分布式系统
+Retry	重试	分布式系统
+Idempotence	幂等性	分布式系统
+Distributed ID	分布式ID	分布式系统
+Snowflake Algorithm	雪花算法	分布式系统
+Remote Procedure Call, RPC	远程过程调用	分布式系统
+Failover	故障转移	分布式系统
+Split-Brain	脑裂	分布式系统
+HyperText Markup Language, HTML	超文本标记语言	前端开发
+Cascading Style Sheets, CSS	层叠样式表	前端开发
+JavaScript, JS	JavaScript	前端开发
+TypeScript, TS	类型化脚本语言	前端开发
+Document Object Model, DOM	文档对象模型	前端开发
+Browser Object Model, BOM	浏览器对象模型	前端开发
+Web Page	网页	前端开发
+Website	网站	前端开发
+Browser	浏览器	前端开发
+Rendering	渲染	前端开发
+Rendering Engine	渲染引擎	前端开发
+Layout	页面布局	前端开发
+Box Model	盒模型	前端开发
+Flexible Box Layout, Flexbox	弹性盒布局	前端开发
+Grid Layout	网格布局	前端开发
+Responsive Design	响应式设计	前端开发
+Mobile First	移动优先	前端开发
+Media Query	媒体查询	前端开发
+Breakpoint	断点	前端开发
+Viewport	视口	前端开发
+Pixel, px	像素	前端开发
+Relative Unit	相对单位	前端开发
+Cascade	层叠	前端开发
+Specificity	特异性	前端开发
+Inheritance	继承	前端开发
+Selector	选择器	前端开发
+Class	类	前端开发
+Identifier, ID	标识符	前端开发
+Attribute	属性	前端开发
+Element	元素	前端开发
+Semantic Markup	语义化	前端开发
+Form	表单	前端开发
+Input Field	输入框	前端开发
+Button	按钮	前端开发
+Hyperlink	超链接	前端开发
+Navigation Bar	导航栏	前端开发
+Header	页眉	前端开发
+Footer	页脚	前端开发
+Sidebar	侧边栏	前端开发
+Modal	模态框	前端开发
+Popup	弹窗	前端开发
+Carousel	轮播图	前端开发
+Dropdown Menu	下拉菜单	前端开发
+Breadcrumb Navigation	面包屑导航	前端开发
+Pagination	分页	前端开发
+Infinite Scroll	无限滚动	前端开发
+Lazy Loading	懒加载	前端开发
+Preloading	预加载	前端开发
+Single Page Application, SPA	单页应用	前端开发
+Multi Page Application, MPA	多页应用	前端开发
+Server-Side Rendering, SSR	服务端渲染	前端开发
+Client-Side Rendering, CSR	客户端渲染	前端开发
+Static Site Generation, SSG	静态站点生成	前端开发
+Incremental Static Regeneration, ISR	增量静态再生	前端开发
+Isomorphic Rendering	同构渲染	前端开发
+Hydration	水合	前端开发
+Component	组件	前端开发
+Component-Based Development	组件化	前端开发
+Props	属性传递	前端开发
+State	状态	前端开发
+State Management	状态管理	前端开发
+Lifecycle	生命周期	前端开发
+Hook	钩子	前端开发
+Virtual DOM	虚拟文档对象模型	前端开发
+Diffing	差异比较	前端开发
+Routing	路由	前端开发
+Front-End Routing	前端路由	前端开发
+Route Guard	路由守卫	前端开发
+Event	事件	前端开发
+Event Listener	事件监听器	前端开发
+Event Bubbling	事件冒泡	前端开发
+Event Capturing	事件捕获	前端开发
+Event Delegation	事件委托	前端开发
+Callback Function	回调函数	前端开发
+Promise	承诺	前端开发
+Asynchronous Programming	异步编程	前端开发
+Async/Await	异步等待	前端开发
+Closure	闭包	前端开发
+Scope	作用域	前端开发
+Prototype Chain	原型链	前端开发
+Arrow Function	箭头函数	前端开发
+Destructuring Assignment	解构赋值	前端开发
+Spread Operator	展开运算符	前端开发
+Template Literal	模板字符串	前端开发
+Module	模块	前端开发
+Modularization	模块化	前端开发
+Bundling	打包	前端开发
+Bundler	打包工具	前端开发
+Transpilation	转译	前端开发
+Minification	压缩	前端开发
+Code Splitting	代码分割	前端开发
+Tree Shaking	摇树优化	前端开发
+Hot Module Replacement, HMR	热模块替换	前端开发
+Development Server	开发服务器	前端开发
+Source Map	源映射	前端开发
+Cross-Origin Resource Sharing, CORS	跨域资源共享	前端开发
+Same-Origin Policy	同源策略	前端开发
+Local Storage	本地存储	前端开发
+Session Storage	会话存储	前端开发
+Browser Cache	浏览器缓存	前端开发
+Service Worker	服务工作线程	前端开发
+Progressive Web App, PWA	渐进式网络应用	前端开发
+WebSocket	网络套接字	前端开发
+Accessibility, A11y	无障碍访问	前端开发
+Search Engine Optimization, SEO	搜索引擎优化	前端开发
+First Contentful Paint, FCP	首屏加载时间	前端开发
+Largest Contentful Paint, LCP	最大内容绘制	前端开发
+Cumulative Layout Shift, CLS	累积布局偏移	前端开发
+First Input Delay, FID	首次输入延迟	前端开发
+Interaction to Next Paint, INP	交互到下一次绘制	前端开发
+Performance Optimization	性能优化	前端开发
+User Interface, UI	用户界面	前端开发
+User Experience, UX	用户体验	前端开发
+Design System	设计系统	前端开发
+Component Library	组件库	前端开发
+CSS Preprocessor	样式预处理器	前端开发
+Utility-First Framework	工具类优先框架	前端开发
+Compatibility	兼容性	前端开发
+Progressive Enhancement	渐进增强	前端开发
+Graceful Degradation	优雅降级	前端开发
+51% Attack	51%攻击	区块链
+Airdrop	空投	区块链
+AltCoin	山寨币	区块链
+BitCoin	比特币	区块链
+Block	区块	区块链
+Block Height	区块高度	区块链
+Block Reward	区块奖励	区块链
+Centralized 中心化	中心化	区块链
+CryptoCurrency	加密数字货币	区块链
+Cryptography	密码学	区块链
+Confirmation	交易确认	区块链
+Decentralized Autonomous Organization, DAO	去中心化自治组织	区块链
+Decentralized APPlication DApp	去中心化应用	区块链
+Distributed Denial Of Service, DDoS	分布式拒绝服务	区块链
+Distributed Ledger Technology DLT	分布式账本技术	区块链
+Double Spending	双花	区块链
+Mining	挖矿	区块链
+Miner	矿工	区块链
+Mining Pool	矿池	区块链
+Minting	铸币奖励	区块链
+Money Laundering	洗钱	区块链
+Nonce	随机数	区块链
+Paper Wallet	纸钱包	区块链
+PreMining	预挖矿	区块链
+Private key	私钥	区块链
+Public key	公钥	区块链
+Seed	种子	区块链
+Smart Contract	智能合约	区块链
+Signature	签名	区块链
+Digital Signature	数字签名	区块链
+Side Chains	侧链	区块链
+Testnet	测试网	区块链
+Timestamp	时间戳	区块链
+Transaction Fee	交易手续费	区块链
+Wallet	钱包	区块链
+White-Paper	白皮书	区块链
+Accounts	账户	区块链
+Balances	余额	区块链
+Byzantine Fault Tolerance, BFT	拜占庭容错	区块链
+BitCoin Ledger	比特币账目	区块链
+BitCoin Network	比特币网络	区块链
+Central Ledger	中央分类帐	区块链
+Chain Linking	链式链接	区块链
+Consensus Process	共识流程	区块链
+Ether	以太	区块链
+Ethereum	以太坊	区块链
+Digital identity	数字身份	区块链
+Fork	分叉	区块链
+Gas	气体	区块链
+Halving	减半	区块链
+Hardfork	硬分叉	区块链
+Hashrate	哈希率	区块链
+Blockchain Explorer	区块链浏览器	区块链
+Genesis Block	创世区块	区块链
+Block Header	区块头	区块链
+Merkle Tree	默克尔树	区块链
+Merkle Root	默克尔根	区块链
+Hash	哈希	区块链
+Hash Pointer	哈希指针	区块链
+Proof of Work, PoW	工作量证明	区块链
+Proof of Stake, PoS	权益证明	区块链
+Delegated Proof of Stake, DPoS	委托权益证明	区块链
+Consensus Mechanism	共识机制	区块链
+Validator	验证者	区块链
+Full Node	全节点	区块链
+Light Node	轻节点	区块链
+Computing Power	算力	区块链
+Mining Difficulty	挖矿难度	区块链
+Block Time	区块时间	区块链
+Transaction	交易	区块链
+Transaction Hash	交易哈希	区块链
+Unspent Transaction Output, UTXO	未花费交易输出	区块链
+Address	地址	区块链
+Mnemonic Phrase	助记词	区块链
+Hot Wallet	热钱包	区块链
+Cold Wallet	冷钱包	区块链
+Hardware Wallet	硬件钱包	区块链
+Multi-Signature, Multisig	多重签名	区块链
+Decentralized Exchange, DEX	去中心化交易所	区块链
+Centralized Exchange, CEX	中心化交易所	区块链
+Automated Market Maker, AMM	自动做市商	区块链
+Liquidity Pool	流动性池	区块链
+Decentralized Finance, DeFi	去中心化金融	区块链
+Non-Fungible Token, NFT	非同质化代币	区块链
+Stablecoin	稳定币	区块链
+Staking	质押	区块链
+Cross-Chain	跨链	区块链
+Cross-Chain Bridge	跨链桥	区块链
+Mainnet	主网	区块链
+Private Blockchain	私有链	区块链
+Consortium Blockchain	联盟链	区块链
+Public Blockchain	公有链	区块链
+Oracle	预言机	区块链
+Zero-Knowledge Proof, ZKP	零知识证明	区块链
+Server	服务器	后端开发
+Client	客户端	后端开发
+Request	请求	后端开发
+Response	响应	后端开发
+Application Programming Interface, API	接口	后端开发
+Representational State Transfer, REST	表述性状态转移	后端开发
+GraphQL	图查询语言	后端开发
+HyperText Transfer Protocol, HTTP	超文本传输协议	后端开发
+HyperText Transfer Protocol Secure, HTTPS	安全超文本传输协议	后端开发
+Status Code	状态码	后端开发
+Request Header	请求头	后端开发
+Response Header	响应头	后端开发
+Request Body	请求体	后端开发
+Controller	控制器	后端开发
+Service Layer	服务层	后端开发
+Data Access Layer, DAL	数据访问层	后端开发
+Model	模型	后端开发
+View	视图	后端开发
+Model-View-Controller, MVC	模型-视图-控制器	后端开发
+Framework	框架	后端开发
+Runtime	运行时	后端开发
+Thread	线程	后端开发
+Process	进程	后端开发
+Parallelism	并行	后端开发
+Asynchronous Processing	异步处理	后端开发
+Synchronous Processing	同步处理	后端开发
+Blocking	阻塞	后端开发
+Non-Blocking	非阻塞	后端开发
+Thread Pool	线程池	后端开发
+Connection Pool	连接池	后端开发
+Database	数据库	后端开发
+Relational Database	关系型数据库	后端开发
+NoSQL Database	非关系型数据库	后端开发
+Structured Query Language, SQL	结构化查询语言	后端开发
+Object-Relational Mapping, ORM	对象关系映射	后端开发
+Atomicity	原子性	后端开发
+Consistency	一致性	后端开发
+Isolation	隔离性	后端开发
+Durability	持久性	后端开发
+Index	索引	后端开发
+Query Optimization	查询优化	后端开发
+Slow Query	慢查询	后端开发
+Data Migration	数据迁移	后端开发
+Database Connection	数据库连接	后端开发
+Cache	缓存	后端开发
+Cache Penetration	缓存穿透	后端开发
+Cache Breakdown	缓存击穿	后端开发
+Cache Avalanche	缓存雪崩	后端开发
+Session	会话	后端开发
+Authentication	认证	后端开发
+Authorization	授权	后端开发
+Identity Verification	身份验证	后端开发
+Access Control	权限控制	后端开发
+Role-Based Access Control, RBAC	基于角色的访问控制	后端开发
+Single Sign-On, SSO	单点登录	后端开发
+Open Authorization, OAuth	开放授权	后端开发
+JSON Web Token, JWT	JSON 网络令牌	后端开发
+Encryption	加密	后端开发
+Decryption	解密	后端开发
+Hashing	哈希	后端开发
+Salting	加盐	后端开发
+Circuit Breaking	熔断	后端开发
+Degradation	降级	后端开发
+Timeout	超时	后端开发
+Message Queue, MQ	消息队列	后端开发
+Publish-Subscribe, Pub/Sub	发布订阅	后端开发
+Event-Driven Architecture, EDA	事件驱动架构	后端开发
+Monolithic Architecture	单体架构	后端开发
+Configuration Center	配置中心	后端开发
+Gateway	网关	后端开发
+Forward Proxy	正向代理	后端开发
+Database Sharding	分库分表	后端开发
+Read-Write Splitting	读写分离	后端开发
+Master-Slave Replication	主从复制	后端开发
+Disaster Recovery	灾难恢复	后端开发
+Audit Log	审计日志	后端开发
+Environment Variable	环境变量	后端开发
+Configuration File	配置文件	后端开发
+Serialization	序列化	后端开发
+Deserialization	反序列化	后端开发
+Data Validation	数据校验	后端开发
+Exception Handling	异常处理	后端开发
+Error Code	错误码	后端开发
+API Documentation	接口文档	后端开发
+API Versioning	接口版本控制	后端开发
+Injection Attack	注入攻击	后端开发
+Cross-Site Scripting, XSS	跨站脚本攻击	后端开发
+Cross-Site Request Forgery, CSRF	跨站请求伪造	后端开发
+Scheduled Task	定时任务	后端开发
+Batch Processing	批处理	后端开发
+File Upload	文件上传	后端开发
+graph	图	图论
+vertex	顶点	图论
+edge	边	图论
+isomorphism	同构	图论
+directd / undirected graph	有向图 / 无向图	图论
+weight	权重	图论
+path / shortest path	路径 / 最短路径	图论
+loop	环	图论
+connected graph / connected component	连通图 / 连通分量	图论
+root	根	图论
+leaf	叶	图论
+degree	度	图论
+level / depth / height	层 / 深度 / 高度	图论
+ancestor / descendant	祖先 / 后代	图论
+parent / child / sibling	双亲 / 孩子 / 兄弟	图论
+forest	森林	图论
+traversal	遍历	图论
+DFS depth first search	深度优先遍历	图论
+BFS breadth first search	广度优先遍历	图论
+adjacency list	邻接表	图论
+adjacency matrix	邻接矩阵	图论
+source	源点	图论
+sink	汇点	图论
+flow	流量	图论
+capacity	容量	图论
+capacity constraint	容量限制	图论
+flow conservation	流量守恒	图论
+maximum flow	最大流	图论
+residual networks	残存网络	图论
+augmenting paths	增广路径	图论
+cut	切割	图论
+skew symmetry	反对称性	图论
+labeling algorithm	一般增广路算法	图论
+capacity scaling algorithm	容量缩放增广路算法	图论
+successive shortest path algorithm	连续最短增广路算法	图论
+generic preflow-push algorithm	一般预流推进算法	图论
+FIFO preflow-push algorithm	先进先出预流推进算法	图论
+highest-label preflow-push algorithm	最高标号预流推进算法	图论
+maximum matching	最大匹配	图论
+prefect matching	完美匹配	图论
+M-saturated	匹配点	图论
+M-unsaturated	非匹配点	图论
+bipartite graph	二分图/偶图	图论
+alternating path	交替路	图论
+subgraph	子图	图论
+Hungarian algorithm	匈牙利算法	图论
+NP-complete	NP完全性	图论
+travelling salesman problem	旅行商问题	图论
+vertex cover problem	顶点覆盖问题	图论
+Hamiltonian cycle / path	哈密顿回路	图论
+graph coloring problem	图着色问题	图论
+reducibility	约化	图论
+tree	树	图论
+binary tree	二叉树	图论
+spanning tree	生成树	图论
+minimum spanning tree, MST	最小生成树	图论
+complete graph	完全图	图论
+simple graph	简单图	图论
+multigraph	多重图	图论
+planar graph	平面图	图论
+regular graph	正则图	图论
+Eulerian path	欧拉路径	图论
+Eulerian circuit	欧拉回路	图论
+indegree	入度	图论
+outdegree	出度	图论
+neighbor	邻居	图论
+adjacency	邻接	图论
+incidence	关联	图论
+connectivity	连通性	图论
+strongly connected	强连通	图论
+weakly connected	弱连通	图论
+strongly connected component, SCC	强连通分量	图论
+bridge	桥	图论
+cut vertex	割点	图论
+biconnected component	双连通分量	图论
+topological sort	拓扑排序	图论
+directed acyclic graph, DAG	有向无环图	图论
+critical path	关键路径	图论
+longest path	最长路径	图论
+diameter	直径	图论
+radius	半径	图论
+center	中心	图论
+eccentricity	偏心距	图论
+clique	团	图论
+independent set	独立集	图论
+dominating set	支配集	图论
+edge coloring	边着色	图论
+chromatic number	色数	图论
+matching	匹配	图论
+Hungarian tree	匈牙利树	图论
+network flow	网络流	图论
+minimum cut	最小割	图论
+max-flow min-cut theorem	最大流最小割定理	图论
+Dijkstra's algorithm	迪杰斯特拉算法	图论
+Volume	大量	大数据
+Velocity	高速	大数据
+Variety	多样	大数据
+Value	价值	大数据
+Variability	可变性	大数据
+Veracity	真实性	大数据
+Hadoop Distributed File System, HDFS	分布式文件系统	大数据
+high throughput	高吞吐量	大数据
+streaming access	流形式	大数据
+Data Warehouse	数据仓库	大数据
+NoSQL	非关系型数据库	大数据
+Structured Method	结构化方法	大数据
+Semi-Structured Data	半结构化数据	大数据
+	非结构化数据	大数据
+Node Manager	节点管理	大数据
+Resource Manager	资源管理	大数据
+Spatial analysis	空间分析	大数据
+Simulation analysis	仿真分析	大数据
+Signal analysis	信号分析	大数据
+Regression analysis	回归分析	大数据
+Data Lake	数据湖	大数据
+Lakehouse	湖仓一体	大数据
+Data Middle Platform	数据中台	大数据
+Data Mart	数据集市	大数据
+Extract-Transform-Load, ETL	抽取-转换-加载	大数据
+Extract-Load-Transform, ELT	抽取-加载-转换	大数据
+Data Collection	数据采集	大数据
+Data Integration	数据集成	大数据
+Data Governance	数据治理	大数据
+Data Quality	数据质量	大数据
+Metadata	元数据	大数据
+Data Lineage	数据血缘	大数据
+Data Modeling	数据建模	大数据
+Dimensional Modeling	维度建模	大数据
+Fact Table	事实表	大数据
+Dimension Table	维表	大数据
+Online Analytical Processing, OLAP	联机分析处理	大数据
+Online Transaction Processing, OLTP	联机事务处理	大数据
+Stream Processing	流处理	大数据
+Real-Time Computing	实时计算	大数据
+Offline Computing	离线计算	大数据
+Data Pipeline	数据管道	大数据
+Data Mining	数据挖掘	大数据
+Feature Engineering	特征工程	大数据
+Data Visualization	数据可视化	大数据
+Business Intelligence, BI	商业智能	大数据
+Metrics System	指标体系	大数据
+User Profile	用户画像	大数据
+Distributed Storage	分布式存储	大数据
+Columnar Storage	列式存储	大数据
+Data Partitioning	数据分区	大数据
+Data Sharding	数据分片	大数据
+Data Replica	数据副本	大数据
+MapReduce	分布式计算框架	大数据
+Apache Spark	统一分析引擎	大数据
+Apache Flink	流处理框架	大数据
+Apache Kafka	分布式消息系统	大数据
+Data Masking	数据脱敏	大数据
+Data Privacy	数据隐私	大数据
+Master Data Management, MDM	主数据管理	大数据
+Data Asset	数据资产	大数据
+operating system, OS	操作系统	操作系统
+kernel	内核	操作系统
+coroutine	协程	操作系统
+process control block, PCB	进程控制块	操作系统
+thread control block, TCB	线程控制块	操作系统
+scheduling	调度	操作系统
+scheduler	调度器	操作系统
+first-come first-served, FCFS	先来先服务	操作系统
+shortest job first, SJF	短作业优先	操作系统
+round-robin scheduling	轮转调度	操作系统
+priority scheduling	优先级调度	操作系统
+multilevel feedback queue	多级反馈队列	操作系统
+context switch	上下文切换	操作系统
+synchronization	同步	操作系统
+mutual exclusion	互斥	操作系统
+semaphore	信号量	操作系统
+mutex	互斥锁	操作系统
+spinlock	自旋锁	操作系统
+deadlock	死锁	操作系统
+livelock	活锁	操作系统
+starvation	饥饿	操作系统
+race condition	竞态条件	操作系统
+critical section	临界区	操作系统
+producer-consumer problem	生产者-消费者问题	操作系统
+readers-writers problem	读者-写者问题	操作系统
+dining philosophers problem	哲学家就餐问题	操作系统
+memory management	内存管理	操作系统
+virtual memory	虚拟内存	操作系统
+paging	分页	操作系统
+segmentation	分段	操作系统
+page table	页表	操作系统
+page frame	页框	操作系统
+page replacement	页面置换	操作系统
+page fault	缺页中断	操作系统
+least recently used, LRU	最近最少使用	操作系统
+first in first out, FIFO	先进先出	操作系统
+working set	工作集	操作系统
+thrashing	抖动	操作系统
+address space	地址空间	操作系统
+logical address	逻辑地址	操作系统
+physical address	物理地址	操作系统
+memory mapping	内存映射	操作系统
+file system	文件系统	操作系统
+file	文件	操作系统
+directory	目录	操作系统
+path	路径	操作系统
+absolute path	绝对路径	操作系统
+relative path	相对路径	操作系统
+file descriptor	文件描述符	操作系统
+inode	索引节点	操作系统
+hard link	硬链接	操作系统
+symbolic link	符号链接	操作系统
+permission	权限	操作系统
+user	用户	操作系统
+user group	用户组	操作系统
+superuser	超级用户	操作系统
+system call	系统调用	操作系统
+user mode	用户态	操作系统
+kernel mode	内核态	操作系统
+interrupt	中断	操作系统
+interrupt handler	中断处理程序	操作系统
+exception	异常	操作系统
+trap	陷阱	操作系统
+device driver	驱动程序	操作系统
+input/output, I/O	输入输出	操作系统
+buffer	缓冲区	操作系统
+disk scheduling	磁盘调度	操作系统
+seek time	寻道时间	操作系统
+rotational latency	旋转延迟	操作系统
+solid-state drive, SSD	固态硬盘	操作系统
+hard disk drive, HDD	机械硬盘	操作系统
+boot	启动	操作系统
+bootloader	引导加载程序	操作系统
+firmware	固件	操作系统
+basic input/output system, BIOS	基本输入输出系统	操作系统
+unified extensible firmware interface, UEFI	统一可扩展固件接口	操作系统
+sandbox	沙箱	操作系统
+inter-process communication, IPC	进程间通信	操作系统
+pipe	管道	操作系统
+named pipe	命名管道	操作系统
+shared memory	共享内存	操作系统
+socket	套接字	操作系统
+signal	信号	操作系统
+daemon	守护进程	操作系统
+background process	后台进程	操作系统
+foreground process	前台进程	操作系统
+zombie process	僵尸进程	操作系统
+orphan process	孤儿进程	操作系统
+parent process	父进程	操作系统
+child process	子进程	操作系统
+process identifier, PID	进程标识符	操作系统
+task	任务	操作系统
+job	作业	操作系统
+time-sharing system	分时系统	操作系统
+real-time operating system, RTOS	实时操作系统	操作系统
+embedded operating system	嵌入式操作系统	操作系统
+distributed operating system	分布式操作系统	操作系统
+graphical user interface, GUI	图形用户界面	操作系统
+shell	外壳程序	操作系统
+registry	注册表	操作系统
+log	日志	操作系统
+crash	崩溃	操作系统
+system update	系统更新	操作系统
+file allocation table, FAT	文件分配表	操作系统
+journaling file system	日志文件系统	操作系统
+copy-on-write, COW	写时复制	操作系统
+Database Management System, DBMS	数据库管理系统	数据库
+Relational Database Management System, RDBMS	关系数据库管理系统	数据库
+Non-Relational Database, NoSQL	非关系数据库	数据库
+Table	表	数据库
+Row	行	数据库
+Column	列	数据库
+Record	记录	数据库
+Field	字段	数据库
+Primary Key	主键	数据库
+Foreign Key	外键	数据库
+Candidate Key	候选键	数据库
+Super Key	超键	数据库
+Unique Key	唯一键	数据库
+Composite Key	复合键	数据库
+Unique Index	唯一索引	数据库
+Composite Index	复合索引	数据库
+Clustered Index	聚簇索引	数据库
+Non-Clustered Index	非聚簇索引	数据库
+B-Tree	B树	数据库
+B+ Tree	B+树	数据库
+Hash Index	哈希索引	数据库
+Query	查询	数据库
+Data Definition Language, DDL	数据定义语言	数据库
+Data Manipulation Language, DML	数据操作语言	数据库
+Data Query Language, DQL	数据查询语言	数据库
+Data Control Language, DCL	数据控制语言	数据库
+Transaction Control Language, TCL	事务控制语言	数据库
+Select	选择	数据库
+Insert	插入	数据库
+Update	更新	数据库
+Delete	删除	数据库
+Join	连接	数据库
+Inner Join	内连接	数据库
+Left Outer Join	左外连接	数据库
+Right Outer Join	右外连接	数据库
+Full Outer Join	全外连接	数据库
+Cross Join	交叉连接	数据库
+Self Join	自连接	数据库
+Subquery	子查询	数据库
+Nested Query	嵌套查询	数据库
+Materialized View	物化视图	数据库
+Stored Procedure	存储过程	数据库
+Trigger	触发器	数据库
+Function	函数	数据库
+Constraint	约束	数据库
+NOT NULL Constraint	非空约束	数据库
+Check Constraint	检查约束	数据库
+Default Constraint	默认约束	数据库
+Referential Integrity	参照完整性	数据库
+Entity Integrity	实体完整性	数据库
+Domain Integrity	域完整性	数据库
+Normal Form	范式	数据库
+First Normal Form, 1NF	第一范式	数据库
+Second Normal Form, 2NF	第二范式	数据库
+Third Normal Form, 3NF	第三范式	数据库
+Boyce-Codd Normal Form, BCNF	巴科斯-科德范式	数据库
+Normalization	规范化	数据库
+Denormalization	反规范化	数据库
+Entity	实体	数据库
+Relationship	关系	数据库
+Entity-Relationship Model, ER Model	实体-关系模型	数据库
+Schema	模式	数据库
+Data Model	数据模型	数据库
+Conceptual Model	概念模型	数据库
+Logical Model	逻辑模型	数据库
+Physical Model	物理模型	数据库
+ACID Properties	ACID特性	数据库
+Savepoint	保存点	数据库
+Isolation Level	隔离级别	数据库
+Read Uncommitted	读未提交	数据库
+Read Committed	读已提交	数据库
+Repeatable Read	可重复读	数据库
+Serializable	串行化	数据库
+Dirty Read	脏读	数据库
+Non-Repeatable Read	不可重复读	数据库
+Phantom Read	幻读	数据库
+Lock	锁	数据库
+Shared Lock	共享锁	数据库
+Exclusive Lock	排他锁	数据库
+Optimistic Locking	乐观锁	数据库
+Pessimistic Locking	悲观锁	数据库
+Concurrency Control	并发控制	数据库
+Recovery	恢复	数据库
+Write-Ahead Logging, WAL	预写式日志	数据库
+Checkpoint	检查点	数据库
+Extract Transform Load, ETL	抽取转换加载	数据库
+Execution Plan	执行计划	数据库
+Full Table Scan	全表扫描	数据库
+Index Scan	索引扫描	数据库
+Data Dictionary	数据字典	数据库
+Local Data Base	本地数据库	数据挖掘
+Data Acquisition, DAQ	数据采集	数据挖掘
+Data Handling	数据处理	数据挖掘
+Data Compression	数据压缩	数据挖掘
+Data Recovery	数据恢复	数据挖掘
+Data Element	数据元	数据挖掘
+Data Redundancy	数据冗余	数据挖掘
+Web data mining	网络数据抽取	数据挖掘
+data standardization	数据标准化	数据挖掘
+Data Backup	数据备份	数据挖掘
+Full Backup	完全备份	数据挖掘
+Incremental Backup	增量备份	数据挖掘
+Differential Backup	差分备份	数据挖掘
+Knowledge Discovery in Databases, KDD	数据库中的知识发现	数据挖掘
+Association Rule Mining	关联规则挖掘	数据挖掘
+Frequent Itemset	频繁项集	数据挖掘
+Support	支持度	数据挖掘
+Confidence	置信度	数据挖掘
+Lift	提升度	数据挖掘
+Apriori Algorithm	Apriori算法	数据挖掘
+FP-Growth Algorithm	FP增长算法	数据挖掘
+Sequential Pattern Mining	序列模式挖掘	数据挖掘
+Classification	分类	数据挖掘
+Cluster Analysis	聚类分析	数据挖掘
+Anomaly Detection	异常检测	数据挖掘
+Outlier	离群点	数据挖掘
+Text Mining	文本挖掘	数据挖掘
+Social Network Analysis, SNA	社交网络分析	数据挖掘
+Sentiment Analysis	情感分析	数据挖掘
+Recommendation System	推荐系统	数据挖掘
+Collaborative Filtering	协同过滤	数据挖掘
+Data Preprocessing	数据预处理	数据挖掘
+Missing Value	缺失值	数据挖掘
+Data Transformation	数据变换	数据挖掘
+Discretization	离散化	数据挖掘
+Feature Selection	特征选择	数据挖掘
+Dimensionality Reduction	降维	数据挖掘
+Principal Component Analysis, PCA	主成分分析	数据挖掘
+Data Cube	数据立方体	数据挖掘
+Drill-Down	下钻	数据挖掘
+Big Data	大数据	数据挖掘
+Stream Data Mining	流数据挖掘	数据挖掘
+Market Basket Analysis	市场篮分析	数据挖掘
+Fraud Detection	欺诈检测	数据挖掘
+Customer Segmentation	客户细分	数据挖掘
+Customer Churn Prediction	客户流失预测	数据挖掘
+Time Series Mining	时间序列挖掘	数据挖掘
+Graph Mining	图挖掘	数据挖掘
+PageRank	页面排名	数据挖掘
+data structure	数据结构	数据结构与算法
+algorithm	算法	数据结构与算法
+array	数组	数据结构与算法
+linked list	链表	数据结构与算法
+singly linked list	单链表	数据结构与算法
+doubly linked list	双向链表	数据结构与算法
+circular linked list	循环链表	数据结构与算法
+stack	栈	数据结构与算法
+queue	队列	数据结构与算法
+double-ended queue, deque	双端队列	数据结构与算法
+priority queue	优先队列	数据结构与算法
+heap	堆	数据结构与算法
+max heap	最大堆	数据结构与算法
+min heap	最小堆	数据结构与算法
+binary search tree, BST	二叉搜索树	数据结构与算法
+balanced binary tree	平衡二叉树	数据结构与算法
+red-black tree	红黑树	数据结构与算法
+AVL tree	AVL树	数据结构与算法
+trie	字典树	数据结构与算法
+hash table	哈希表	数据结构与算法
+hash function	哈希函数	数据结构与算法
+hash collision	哈希冲突	数据结构与算法
+depth-first search, DFS	深度优先搜索	数据结构与算法
+breadth-first search, BFS	广度优先搜索	数据结构与算法
+sorting algorithm	排序算法	数据结构与算法
+bubble sort	冒泡排序	数据结构与算法
+selection sort	选择排序	数据结构与算法
+insertion sort	插入排序	数据结构与算法
+merge sort	归并排序	数据结构与算法
+quicksort	快速排序	数据结构与算法
+heapsort	堆排序	数据结构与算法
+counting sort	计数排序	数据结构与算法
+radix sort	基数排序	数据结构与算法
+bucket sort	桶排序	数据结构与算法
+shell sort	希尔排序	数据结构与算法
+binary search	二分查找	数据结构与算法
+linear search	线性查找	数据结构与算法
+interpolation search	插值查找	数据结构与算法
+time complexity	时间复杂度	数据结构与算法
+space complexity	空间复杂度	数据结构与算法
+Big O notation	大O符号	数据结构与算法
+asymptotic analysis	渐近分析	数据结构与算法
+recursion	递归	数据结构与算法
+divide and conquer	分治	数据结构与算法
+dynamic programming, DP	动态规划	数据结构与算法
+greedy algorithm	贪心算法	数据结构与算法
+backtracking	回溯	数据结构与算法
+branch and bound	分支限界	数据结构与算法
+shortest path	最短路径	数据结构与算法
+Floyd-Warshall algorithm	弗洛伊德算法	数据结构与算法
+Bellman-Ford algorithm	贝尔曼-福特算法	数据结构与算法
+Kruskal's algorithm	克鲁斯卡尔算法	数据结构与算法
+Prim's algorithm	普里姆算法	数据结构与算法
+disjoint set union, DSU	并查集	数据结构与算法
+segment tree	线段树	数据结构与算法
+binary indexed tree, BIT	树状数组	数据结构与算法
+skip list	跳表	数据结构与算法
+Bloom filter	布隆过滤器	数据结构与算法
+string matching	字符串匹配	数据结构与算法
+Knuth-Morris-Pratt algorithm, KMP	KMP算法	数据结构与算法
+edit distance	编辑距离	数据结构与算法
+longest common subsequence, LCS	最长公共子序列	数据结构与算法
+longest increasing subsequence, LIS	最长递增子序列	数据结构与算法
+knapsack problem	背包问题	数据结构与算法
+two pointers	双指针	数据结构与算法
+sliding window	滑动窗口	数据结构与算法
+prefix sum	前缀和	数据结构与算法
+difference array	差分数组	数据结构与算法
+monotonic stack	单调栈	数据结构与算法
+monotonic queue	单调队列	数据结构与算法
+tree traversal	树遍历	数据结构与算法
+preorder traversal	前序遍历	数据结构与算法
+inorder traversal	中序遍历	数据结构与算法
+postorder traversal	后序遍历	数据结构与算法
+level-order traversal	层序遍历	数据结构与算法
+leaf node	叶节点	数据结构与算法
+root node	根节点	数据结构与算法
+subtree	子树	数据结构与算法
+tree height	树的高度	数据结构与算法
+node depth	节点深度	数据结构与算法
+balance factor	平衡因子	数据结构与算法
+rotation	旋转	数据结构与算法
+sentinel node	哨兵节点	数据结构与算法
+head node	头节点	数据结构与算法
+tail node	尾节点	数据结构与算法
+dummy node	哑节点	数据结构与算法
+circular queue	循环队列	数据结构与算法
+dynamic array	动态数组	数据结构与算法
+sparse matrix	稀疏矩阵	数据结构与算法
+bitmap	位图	数据结构与算法
+bit manipulation	位运算	数据结构与算法
+exclusive or, XOR	异或	数据结构与算法
+quickselect	快速选择	数据结构与算法
+randomized algorithm	随机算法	数据结构与算法
+approximation algorithm	近似算法	数据结构与算法
+heuristic algorithm	启发式算法	数据结构与算法
+brute-force algorithm	蛮力算法	数据结构与算法
+iteration	迭代	数据结构与算法
+tail recursion	尾递归	数据结构与算法
+memoization	记忆化	数据结构与算法
+state transition	状态转移	数据结构与算法
+subproblem	子问题	数据结构与算法
+optimal substructure	最优子结构	数据结构与算法
+overlapping subproblems	重叠子问题	数据结构与算法
+amortized analysis	摊还分析	数据结构与算法
+stable sort	稳定排序	数据结构与算法
+in-place sort	原地排序	数据结构与算法
+comparison sort	比较排序	数据结构与算法
+k-Nearest Neighbor, KNN	k邻近算法	机器学习
+Decision Tree	决策树	机器学习
+Naive Bayes model NBM	朴素贝叶斯	机器学习
+Support Vector Machine SVM	支持向量机	机器学习
+linear regression	线性回归	机器学习
+clustering	聚类	机器学习
+reinforcement learning	强化学习	机器学习
+Deep Learning	深度学习	机器学习
+neural networks	神经网络	机器学习
+overfitting	过拟合	机器学习
+underfitting	欠拟合	机器学习
+classifier	分类器	机器学习
+precision	查准率	机器学习
+recall	查全率 / 召回率	机器学习
+binary classifier	二元分类	机器学习
+separating hyperplane	凸集分离定理 / 超平面分离定理	机器学习
+generative learning models	生成模型	机器学习
+discriminative learning models	判别模型	机器学习
+optimisation	优化	机器学习
+gradient descent	梯度下降	机器学习
+threshold	阈值	机器学习
+perceptron	感知机	机器学习
+learning rate	步长	机器学习
+first order	一阶	机器学习
+derivative	导数	机器学习
+minima	极小值	机器学习
+conditional probaility	条件概率	机器学习
+training set	训练集	机器学习
+validation set	验证集	机器学习
+test set	测试集	机器学习
+hold-out method	留出法	机器学习
+double cross validation	交叉验证法	机器学习
+K-fold cross validation	K-折交叉验证	机器学习
+leave-one-out cross validation	留一法	机器学习
+Taylor expansion	泰勒展开	机器学习
+loss function	损失函数	机器学习
+step function	阶跃函数	机器学习
+activation function	激活函数	机器学习
+multilayer perceptron	多层感知机	机器学习
+chain rule	链式法则	机器学习
+information entropy	信息熵	机器学习
+information gain	信息增益	机器学习
+gain ratio	增益率	机器学习
+Gini index	基尼指数	机器学习
+pruning	剪枝	机器学习
+pre-pruning	预剪枝	机器学习
+post-pruning	后剪枝	机器学习
+kernel method	核方法	机器学习
+kernel learning	核学习	机器学习
+Supervised Learning	监督学习	机器学习
+Unsupervised Learning	无监督学习	机器学习
+Semi-Supervised Learning	半监督学习	机器学习
+Self-Supervised Learning	自监督学习	机器学习
+Transfer Learning	迁移学习	机器学习
+Meta-Learning	元学习	机器学习
+Ensemble Learning	集成学习	机器学习
+Random Forest	随机森林	机器学习
+Gradient Boosting	梯度提升	机器学习
+Extreme Gradient Boosting, XGBoost	极端梯度提升	机器学习
+Logistic Regression	逻辑回归	机器学习
+K-Means Clustering	K均值聚类	机器学习
+Hierarchical Clustering	层次聚类	机器学习
+Gaussian Mixture Model, GMM	高斯混合模型	机器学习
+Hidden Markov Model, HMM	隐马尔可夫模型	机器学习
+Conditional Random Field, CRF	条件随机场	机器学习
+Standardization	标准化	机器学习
+One-Hot Encoding	独热编码	机器学习
+Data Augmentation	数据增强	机器学习
+Class Imbalance	类别不平衡	机器学习
+Regularization	正则化	机器学习
+Ridge Regression	岭回归	机器学习
+Lasso Regression	套索回归	机器学习
+Bias-Variance Tradeoff	偏差-方差权衡	机器学习
+Confusion Matrix	混淆矩阵	机器学习
+F1 Score	F1分数	机器学习
+Receiver Operating Characteristic Curve, ROC Curve	受试者工作特征曲线	机器学习
+Area Under the Curve, AUC	曲线下面积	机器学习
+Mean Absolute Error, MAE	平均绝对误差	机器学习
+Mean Squared Error, MSE	均方误差	机器学习
+Root Mean Square Error, RMSE	均方根误差	机器学习
+Stochastic Gradient Descent, SGD	随机梯度下降	机器学习
+Adaptive Moment Estimation, Adam	自适应矩估计	机器学习
+Batch Normalization	批量归一化	机器学习
+Dropout	丢弃法	机器学习
+Early Stopping	早停	机器学习
+Hyperparameter	超参数	机器学习
+Grid Search	网格搜索	机器学习
+Convolutional Neural Network, CNN	卷积神经网络	机器学习
+Recurrent Neural Network, RNN	循环神经网络	机器学习
+Long Short-Term Memory, LSTM	长短期记忆网络	机器学习
+Mobile Application	移动应用	移动开发
+Native Application	原生应用	移动开发
+Cross-Platform Application	跨平台应用	移动开发
+Hybrid Application	混合应用	移动开发
+Web Application	网页应用	移动开发
+Mini Program	小程序	移动开发
+Android	安卓	移动开发
+iOS	苹果移动操作系统	移动开发
+Software Development Kit, SDK	软件开发工具包	移动开发
+Integrated Development Environment, IDE	集成开发环境	移动开发
+Emulator	模拟器	移动开发
+Real Device Debugging	真机调试	移动开发
+App Store	应用商店	移动开发
+App Release	应用上架	移动开发
+App Review	应用审核	移动开发
+App Signing	应用签名	移动开发
+Installation Package	安装包	移动开发
+Android Package, APK	安卓安装包	移动开发
+Android App Bundle, AAB	安卓应用包	移动开发
+iOS App Store Package, IPA	苹果安装包	移动开发
+Activity	活动	移动开发
+Fragment	碎片	移动开发
+View Controller	视图控制器	移动开发
+Auto Layout	自动布局	移动开发
+Declarative UI	声明式界面	移动开发
+Imperative UI	命令式界面	移动开发
+Foreground	前台	移动开发
+Background	后台	移动开发
+Suspended	挂起	移动开发
+Navigation	导航	移动开发
+Tab Bar	标签栏	移动开发
+Drawer Navigation	抽屉导航	移动开发
+Gesture	手势	移动开发
+Touch Event	触摸事件	移动开发
+Swipe	滑动	移动开发
+Long Press	长按	移动开发
+Double Tap	双击	移动开发
+Pinch to Zoom	捏合缩放	移动开发
+Scrolling	滚动	移动开发
+Pull to Refresh	下拉刷新	移动开发
+Load More	上拉加载	移动开发
+List	列表	移动开发
+Grid	网格	移动开发
+Card	卡片	移动开发
+Dialog	弹窗	移动开发
+Bottom Sheet	底部弹窗	移动开发
+Toast	提示框	移动开发
+Push Notification	推送通知	移动开发
+Local Notification	本地通知	移动开发
+Notification Permission	通知权限	移动开发
+Runtime Permission	运行时权限	移动开发
+Camera Permission	相机权限	移动开发
+Location Permission	定位权限	移动开发
+Global Positioning System, GPS	全球定位系统	移动开发
+Geolocation	地理位置	移动开发
+Map	地图	移动开发
+Sensor	传感器	移动开发
+Accelerometer	加速度计	移动开发
+Gyroscope	陀螺仪	移动开发
+Biometric Authentication	生物识别	移动开发
+Fingerprint Recognition	指纹识别	移动开发
+Face Recognition	面容识别	移动开发
+QR Code Scanning	二维码扫描	移动开发
+Barcode Scanning	条形码扫描	移动开发
+Bluetooth	蓝牙	移动开发
+Near Field Communication, NFC	近场通信	移动开发
+Wi-Fi	无线网络	移动开发
+Mobile Network	移动网络	移动开发
+Offline Mode	离线模式	移动开发
+Data Synchronization	数据同步	移动开发
+Local Database	本地数据库	移动开发
+Key-Value Storage	键值存储	移动开发
+Network Request	网络请求	移动开发
+API Call	接口调用	移动开发
+Data Parsing	数据解析	移动开发
+Image Loading	图片加载	移动开发
+Image Caching	图片缓存	移动开发
+Video Playback	视频播放	移动开发
+Audio Playback	音频播放	移动开发
+Background Playback	后台播放	移动开发
+Screen Adaptation	屏幕适配	移动开发
+Pixel Density	像素密度	移动开发
+Density-Independent Pixel, dp	密度无关像素	移动开发
+Scale-Independent Pixel, sp	缩放无关像素	移动开发
+Safe Area	安全区域	移动开发
+Notched Screen	刘海屏	移动开发
+Foldable Screen	折叠屏	移动开发
+Dark Mode	深色模式	移动开发
+Dynamic Type	动态字体	移动开发
+Accessibility	无障碍	移动开发
+Internationalization, i18n	国际化	移动开发
+Localization, l10n	本地化	移动开发
+Crash Log	崩溃日志	移动开发
+Performance Monitoring	性能监控	移动开发
+Launch Time	启动时间	移动开发
+Cold Start	冷启动	移动开发
+Warm Start	热启动	移动开发
+Memory Leak	内存泄漏	移动开发
+Battery Optimization	电量优化	移动开发
+App Size	包体积	移动开发
+Hot Update	热更新	移动开发
+Gray Release	灰度发布	移动开发
+Remote Configuration	远程配置	移动开发
+Event Tracking	埋点	移动开发
+User Behavior Analytics	用户行为分析	移动开发
+In-App Purchase, IAP	应用内购买	移动开发
+Subscription	订阅	移动开发
+Identifier for Advertisers, IDFA	广告标识符	移动开发
+App Tracking Transparency, ATT	应用跟踪透明度	移动开发
+Deep Link	深度链接	移动开发
+Universal Link	通用链接	移动开发
+App Link	应用链接	移动开发
+Share	分享	移动开发
+Third-Party Login	第三方登录	移动开发
+scalar	标量	线性代数
+vector	向量	线性代数
+matrix	矩阵	线性代数
+tensor	张量	线性代数
+transpose	转置	线性代数
+diagonal	对角线	线性代数
+matrix product	矩阵乘积	线性代数
+dot product	点积	线性代数
+matrix inversion	矩阵逆	线性代数
+identity matrix	单位矩阵	线性代数
+origin	原点	线性代数
+linear combination	线性组合	线性代数
+span	生成子空间	线性代数
+column space	列空间	线性代数
+range	值域	线性代数
+linear dependence	线性相关	线性代数
+norm	范数	线性代数
+diagonal matrix	对角矩阵	线性代数
+symmetric	对称	线性代数
+unit vector	单位向量	线性代数
+orthogonal	正交	线性代数
+orthonormal	标准正交	线性代数
+row vector	行向量	线性代数
+column vector	列向量	线性代数
+zero vector	零向量	线性代数
+zero matrix	零矩阵	线性代数
+square matrix	方阵	线性代数
+upper triangular matrix	上三角矩阵	线性代数
+lower triangular matrix	下三角矩阵	线性代数
+eigenvalue	特征值	线性代数
+eigenvector	特征向量	线性代数
+characteristic polynomial	特征多项式	线性代数
+determinant	行列式	线性代数
+rank	秩	线性代数
+null space	零空间	线性代数
+row space	行空间	线性代数
+linear independence	线性无关	线性代数
+linear transformation	线性变换	线性代数
+basis	基	线性代数
+dimension	维数	线性代数
+coordinates	坐标	线性代数
+subspace	子空间	线性代数
+affine space	仿射空间	线性代数
+inner product	内积	线性代数
+outer product	外积	线性代数
+cross product	叉积	线性代数
+projection	投影	线性代数
+orthogonal complement	正交补	线性代数
+Gram-Schmidt orthogonalization	格拉姆-施密特正交化	线性代数
+singular value decomposition, SVD	奇异值分解	线性代数
+eigendecomposition	特征分解	线性代数
+QR decomposition	QR分解	线性代数
+LU decomposition	LU分解	线性代数
+Cholesky decomposition	楚列斯基分解	线性代数
+pseudoinverse	伪逆	线性代数
+condition number	条件数	线性代数
+trace	迹	线性代数
+adjugate matrix	伴随矩阵	线性代数
+minor	余子式	线性代数
+cofactor	代数余子式	线性代数
+Gaussian elimination	高斯消元法	线性代数
+row echelon form	行阶梯形	线性代数
+reduced row echelon form, RREF	约化行阶梯形	线性代数
+homogeneous linear system	齐次线性方程组	线性代数
+variable	变量	编程基础
+constant	常量	编程基础
+data type	数据类型	编程基础
+integer	整数	编程基础
+floating-point number	浮点数	编程基础
+boolean value	布尔值	编程基础
+character	字符	编程基础
+string	字符串	编程基础
+tuple	元组	编程基础
+dictionary	字典	编程基础
+set	集合	编程基础
+object	对象	编程基础
+method	方法	编程基础
+argument	实参	编程基础
+return value	返回值	编程基础
+global variable	全局变量	编程基础
+local variable	局部变量	编程基础
+operator	运算符	编程基础
+expression	表达式	编程基础
+statement	语句	编程基础
+assignment	赋值	编程基础
+conditional statement	条件语句	编程基础
+comment	注释	编程基础
+syntax	语法	编程基础
+semantics	语义	编程基础
+interpreter	解释器	编程基础
+source code	源代码	编程基础
+machine code	机器码	编程基础
+bytecode	字节码	编程基础
+debugging	调试	编程基础
+error handling	错误处理	编程基础
+input	输入	编程基础
+output	输出	编程基础
+package	包	编程基础
+library	库	编程基础
+object-oriented programming, OOP	面向对象编程	编程基础
+encapsulation	封装	编程基础
+polymorphism	多态	编程基础
+abstraction	抽象	编程基础
+interface	接口	编程基础
+constructor	构造方法	编程基础
+destructor	析构方法	编程基础
+static variable	静态变量	编程基础
+instance	实例	编程基础
+reference	引用	编程基础
+pointer	指针	编程基础
+memory	内存	编程基础
+garbage collection, GC	垃圾回收	编程基础
+type casting	类型转换	编程基础
+implicit conversion	隐式转换	编程基础
+explicit conversion	显式转换	编程基础
+logical operator	逻辑运算符	编程基础
+arithmetic operator	算术运算符	编程基础
+comparison operator	比较运算符	编程基础
+bitwise operator	位运算符	编程基础
+string concatenation	字符串拼接	编程基础
+formatting	格式化	编程基础
+slice	切片	编程基础
+sorting	排序	编程基础
+searching	查找	编程基础
+pseudocode	伪代码	编程基础
+flowchart	流程图	编程基础
+unit test	单元测试	编程基础
+integration test	集成测试	编程基础
+refactoring	重构	编程基础
+naming convention	命名规范	编程基础
+readability	可读性	编程基础
+maintainability	可维护性	编程基础
+anonymous function	匿名函数	编程基础
+generator	生成器	编程基础
+iterator	迭代器	编程基础
+decorator	装饰器	编程基础
+generics	泛型	编程基础
+template	模板	编程基础
+enumeration	枚举	编程基础
+structure	结构体	编程基础
+union	联合体	编程基础
+import	导入	编程基础
+export	导出	编程基础
+dependency	依赖	编程基础
+command line	命令行	编程基础
+terminal	终端	编程基础
+programming language	编程语言	编程基础
+high-level language	高级语言	编程基础
+low-level language	低级语言	编程基础
+Cybersecurity	网络安全	网络安全
+Information Security	信息安全	网络安全
+Confidentiality	机密性	网络安全
+Integrity	完整性	网络安全
+Auditing	审计	网络安全
+Non-Repudiation	不可否认性	网络安全
+Attribute-Based Access Control, ABAC	基于属性的访问控制	网络安全
+Separation of Duties	职责分离	网络安全
+Multi-Factor Authentication, MFA	多因素认证	网络安全
+Two-Factor Authentication, 2FA	双因素认证	网络安全
+Password	密码	网络安全
+Password Policy	密码策略	网络安全
+Biometrics	生物识别	网络安全
+Digital Certificate	数字证书	网络安全
+Public Key Infrastructure, PKI	公钥基础设施	网络安全
+Certificate Authority, CA	证书颁发机构	网络安全
+Symmetric Encryption	对称加密	网络安全
+Asymmetric Encryption	非对称加密	网络安全
+Key	密钥	网络安全
+Key Management	密钥管理	网络安全
+Hash Value	哈希值	网络安全
+Salt	盐	网络安全
+Advanced Encryption Standard, AES	高级加密标准	网络安全
+Data Encryption Standard, DES	数据加密标准	网络安全
+RSA Algorithm, RSA	RSA算法	网络安全
+Elliptic Curve Cryptography, ECC	椭圆曲线密码学	网络安全
+Secure Sockets Layer, SSL	安全套接层	网络安全
+Intrusion Detection System, IDS	入侵检测系统	网络安全
+Intrusion Prevention System, IPS	入侵防御系统	网络安全
+Security Information and Event Management, SIEM	安全信息和事件管理	网络安全
+Vulnerability	漏洞	网络安全
+Vulnerability Assessment	漏洞评估	网络安全
+Penetration Testing	渗透测试	网络安全
+Patch	补丁	网络安全
+Malware	恶意软件	网络安全
+Virus	病毒	网络安全
+Worm	蠕虫	网络安全
+Trojan Horse	木马	网络安全
+Ransomware	勒索软件	网络安全
+Spyware	间谍软件	网络安全
+Adware	广告软件	网络安全
+Keylogger	键盘记录器	网络安全
+Backdoor	后门	网络安全
+Botnet	僵尸网络	网络安全
+Denial-of-Service Attack, DoS	拒绝服务攻击	网络安全
+Distributed Denial-of-Service Attack, DDoS	分布式拒绝服务攻击	网络安全
+Phishing	钓鱼	网络安全
+Spear Phishing	鱼叉式钓鱼	网络安全
+Social Engineering	社会工程	网络安全
+Brute-Force Attack	暴力破解	网络安全
+Dictionary Attack	字典攻击	网络安全
+Rainbow Table	彩虹表	网络安全
+SQL Injection	SQL注入	网络安全
+Buffer Overflow	缓冲区溢出	网络安全
+Zero-Day Vulnerability	零日漏洞	网络安全
+Privilege Escalation	权限提升	网络安全
+Man-in-the-Middle Attack, MITM	中间人攻击	网络安全
+Replay Attack	重放攻击	网络安全
+Session Hijacking	会话劫持	网络安全
+Sniffing	嗅探	网络安全
+Spoofing	欺骗	网络安全
+IP Spoofing	IP欺骗	网络安全
+DNS Spoofing	DNS欺骗	网络安全
+Threat	威胁	网络安全
+Risk	风险	网络安全
+Risk Assessment	风险评估	网络安全
+Security Policy	安全策略	网络安全
+Incident Response	事件响应	网络安全
+Data Breach	数据泄露	网络安全
+Data Loss Prevention, DLP	数据丢失防护	网络安全
+Endpoint Security	端点安全	网络安全
+Network Segmentation	网络分段	网络安全
+Zero Trust	零信任	网络安全
+Honeypot	蜜罐	网络安全
+Security Operations Center, SOC	安全运营中心	网络安全
+Threat Intelligence	威胁情报	网络安全
+Malware Analysis	恶意代码分析	网络安全
+Forensics	取证	网络安全
+Digital Forensics	数字取证	网络安全
+Access Log	访问日志	网络安全
+Security Audit	安全审计	网络安全
+Compliance	合规	网络安全
+General Data Protection Regulation, GDPR	通用数据保护条例	网络安全
+Secure Development Life Cycle, SDLC	安全开发生命周期	网络安全
+Supply Chain Security	供应链安全	网络安全
+Container Security	容器安全	网络安全
+Internet of Things Security, IoT Security	物联网安全	网络安全
+Privileged Access Management, PAM	特权访问管理	网络安全
+Key Rotation	密钥轮换	网络安全
+Security Baseline	安全基线	网络安全
+Computer Network	计算机网络	计算机网络
+Local Area Network, LAN	局域网	计算机网络
+Wide Area Network, WAN	广域网	计算机网络
+Metropolitan Area Network, MAN	城域网	计算机网络
+Personal Area Network, PAN	个人区域网	计算机网络
+Internet	互联网	计算机网络
+Intranet	内联网	计算机网络
+Extranet	外联网	计算机网络
+Network Topology	网络拓扑	计算机网络
+Star Topology	星型拓扑	计算机网络
+Bus Topology	总线型拓扑	计算机网络
+Ring Topology	环型拓扑	计算机网络
+Mesh Topology	网状拓扑	计算机网络
+Tree Topology	树型拓扑	计算机网络
+Protocol	协议	计算机网络
+Protocol Stack	协议栈	计算机网络
+Open Systems Interconnection, OSI	开放系统互连	计算机网络
+Physical Layer	物理层	计算机网络
+Data Link Layer	数据链路层	计算机网络
+Network Layer	网络层	计算机网络
+Transport Layer	传输层	计算机网络
+Session Layer	会话层	计算机网络
+Presentation Layer	表示层	计算机网络
+Application Layer	应用层	计算机网络
+Transmission Control Protocol, TCP	传输控制协议	计算机网络
+User Datagram Protocol, UDP	用户数据报协议	计算机网络
+Internet Protocol, IP	网际协议	计算机网络
+Internet Protocol Version 4, IPv4	互联网协议第4版	计算机网络
+Internet Protocol Version 6, IPv6	互联网协议第6版	计算机网络
+IP Address	IP地址	计算机网络
+Subnet	子网	计算机网络
+Subnet Mask	子网掩码	计算机网络
+Default Gateway	默认网关	计算机网络
+Router	路由器	计算机网络
+Switch	交换机	计算机网络
+Hub	集线器	计算机网络
+Modem	调制解调器	计算机网络
+Network Interface Card, NIC	网卡	计算机网络
+Media Access Control Address, MAC	媒体访问控制地址	计算机网络
+Domain Name	域名	计算机网络
+Dynamic Host Configuration Protocol, DHCP	动态主机配置协议	计算机网络
+File Transfer Protocol, FTP	文件传输协议	计算机网络
+Simple Mail Transfer Protocol, SMTP	简单邮件传输协议	计算机网络
+Post Office Protocol Version 3, POP3	邮局协议第3版	计算机网络
+Internet Message Access Protocol, IMAP	互联网消息访问协议	计算机网络
+Telnet	远程登录	计算机网络
+Secure Shell, SSH	安全外壳协议	计算机网络
+Simple Network Management Protocol, SNMP	简单网络管理协议	计算机网络
+Address Resolution Protocol, ARP	地址解析协议	计算机网络
+Internet Control Message Protocol, ICMP	互联网控制消息协议	计算机网络
+Routing Table	路由表	计算机网络
+Routing Protocol	路由协议	计算机网络
+Static Routing	静态路由	计算机网络
+Dynamic Routing	动态路由	计算机网络
+Open Shortest Path First, OSPF	开放最短路径优先	计算机网络
+Border Gateway Protocol, BGP	边界网关协议	计算机网络
+Routing Information Protocol, RIP	路由信息协议	计算机网络
+Autonomous System, AS	自治系统	计算机网络
+Packet	数据包	计算机网络
+Frame	数据帧	计算机网络
+Datagram	数据报	计算机网络
+Fragmentation	分片	计算机网络
+Decapsulation	解封装	计算机网络
+Bandwidth	带宽	计算机网络
+Jitter	时延抖动	计算机网络
+Round-Trip Time, RTT	往返时间	计算机网络
+Packet Loss	丢包	计算机网络
+Congestion	拥塞	计算机网络
+Congestion Control	拥塞控制	计算机网络
+Flow Control	流量控制	计算机网络
+Error Control	差错控制	计算机网络
+Checksum	校验和	计算机网络
+Cyclic Redundancy Check, CRC	循环冗余校验	计算机网络
+Three-Way Handshake	三次握手	计算机网络
+Four-Way Handshake	四次挥手	计算机网络
+Port	端口	计算机网络
+Port Number	端口号	计算机网络
+Client/Server Architecture, C/S	客户端/服务器架构	计算机网络
+Peer-to-Peer Network, P2P	对等网络	计算机网络
+Wireless Local Area Network, WLAN	无线局域网	计算机网络
+Wireless Fidelity, Wi-Fi	无线保真	计算机网络
+Access Point, AP	接入点	计算机网络
+Service Set Identifier, SSID	服务集标识符	计算机网络
+Ethernet	以太网	计算机网络
+Optical Fiber	光纤	计算机网络
+Twisted Pair	双绞线	计算机网络
+Coaxial Cable	同轴电缆	计算机网络
+Network Address Translation, NAT	网络地址转换	计算机网络
+Proxy Server	代理服务器	计算机网络
+Quality of Service, QoS	服务质量	计算机网络
+Maximum Transmission Unit, MTU	最大传输单元	计算机网络
+Broadcast	广播	计算机网络
+Multicast	多播	计算机网络
+Unicast	单播	计算机网络
+Anycast	任播	计算机网络
+Network Interface	网络接口	计算机网络
+Host	主机	计算机网络
+Link	链路	计算机网络
+Hop Count	跳数	计算机网络
+Software Engineering	软件工程	软件工程
+Software Development Life Cycle, SDLC	软件开发生命周期	软件工程
+Requirements Analysis	需求分析	软件工程
+Requirements Engineering	需求工程	软件工程
+Functional Requirements	功能需求	软件工程
+Non-Functional Requirements, NFR	非功能需求	软件工程
+User Story	用户故事	软件工程
+Use Case	用例	软件工程
+Acceptance Criteria	验收标准	软件工程
+System Design	系统设计	软件工程
+Software Architecture	软件架构	软件工程
+Detailed Design	详细设计	软件工程
+High-Level Design, HLD	概要设计	软件工程
+Procedural Programming	面向过程编程	软件工程
+Functional Programming, FP	函数式编程	软件工程
+Design Pattern	设计模式	软件工程
+Singleton Pattern	单例模式	软件工程
+Factory Pattern	工厂模式	软件工程
+Observer Pattern	观察者模式	软件工程
+Strategy Pattern	策略模式	软件工程
+Adapter Pattern	适配器模式	软件工程
+Decorator Pattern	装饰器模式	软件工程
+Proxy Pattern	代理模式	软件工程
+Model-View-ViewModel, MVVM	模型-视图-视图模型	软件工程
+Layered Architecture	分层架构	软件工程
+Microservices Architecture	微服务架构	软件工程
+Client-Server Architecture	客户端-服务器架构	软件工程
+Service-Oriented Architecture, SOA	面向服务架构	软件工程
+Domain-Driven Design, DDD	领域驱动设计	软件工程
+Test-Driven Development, TDD	测试驱动开发	软件工程
+Behavior-Driven Development, BDD	行为驱动开发	软件工程
+Agile Development	敏捷开发	软件工程
+Scrum	Scrum框架	软件工程
+Kanban	看板	软件工程
+Sprint	冲刺	软件工程
+Daily Standup	每日站会	软件工程
+Waterfall Model	瀑布模型	软件工程
+Spiral Model	螺旋模型	软件工程
+Prototyping	原型	软件工程
+Incremental Model	增量模型	软件工程
+Extreme Programming, XP	极限编程	软件工程
+Pair Programming	结对编程	软件工程
+Code Smell	代码异味	软件工程
+Technical Debt	技术债务	软件工程
+Code Quality	代码质量	软件工程
+Static Code Analysis	静态代码分析	软件工程
+Coding Standards	代码规范	软件工程
+Technical Documentation	技术文档	软件工程
+Unit Testing	单元测试	软件工程
+Integration Testing	集成测试	软件工程
+System Testing	系统测试	软件工程
+Acceptance Testing	验收测试	软件工程
+Regression Testing	回归测试	软件工程
+Performance Testing	性能测试	软件工程
+Load Testing	负载测试	软件工程
+Stress Testing	压力测试	软件工程
+Security Testing	安全测试	软件工程
+Automated Testing	自动化测试	软件工程
+Test Case	测试用例	软件工程
+Test Coverage	测试覆盖率	软件工程
+Bug	缺陷	软件工程
+Release Management	发布管理	软件工程
+Maintenance	维护	软件工程
+Portability	可移植性	软件工程
+Security	安全性	软件工程
+Multithreading	多线程	软件工程
+Dependency Injection, DI	依赖注入	软件工程
+Inversion of Control, IoC	控制反转	软件工程
+Coupling	耦合	软件工程
+Cohesion	内聚	软件工程
+Single Responsibility Principle, SRP	单一职责原则	软件工程
+Open-Closed Principle, OCP	开闭原则	软件工程
+Liskov Substitution Principle, LSP	里氏替换原则	软件工程
+Interface Segregation Principle, ISP	接口隔离原则	软件工程
+Dependency Inversion Principle, DIP	依赖倒置原则	软件工程
+Don't Repeat Yourself, DRY	不要重复自己	软件工程
+Law of Demeter, LoD	最少知识原则	软件工程
+Cyclomatic Complexity	圈复杂度	软件工程
+Project Management	项目管理	软件工程
+Risk Management	风险管理	软件工程
+Quality Assurance, QA	质量保证	软件工程
+Quality Control, QC	质量控制	软件工程
+Software Configuration Management, SCM	软件配置管理	软件工程
+Stakeholder	利益相关者	软件工程
+Software Engineer	软件工程师	软件工程
+Architect	架构师	软件工程
+Legacy System	遗留系统	软件工程
+System Integration	系统集成	软件工程
+Open-Source Software, OSS	开源软件	软件工程
